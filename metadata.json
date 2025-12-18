@@ -1,0 +1,5 @@
+{
+  "name": "Syntropic Nexus",
+  "description": "An advanced, AI-driven generative ecosystem visualizer. It uses the Gemini API to interpret natural language commands into real-time visual system parameters, manipulating a D3.js force-directed syntropic graph.",
+  "requestFramePermissions": []
+}
